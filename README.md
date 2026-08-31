@@ -1,3 +1,5 @@
+
+
 # tap-to-tmux
 
 Push notifications and one-tap deep links for AI agents running in **tmux** on a remote server.
@@ -281,6 +283,7 @@ All settings live in `~/.config/tap-to-tmux/config.env`:
 | `NOTIFY_EXCLUDE_DIRS` | No | Colon-separated path prefixes that will never trigger notifications. Example: `/data/notes:/home/user/scratch`. Useful for personal notes or low-signal dirs. |
 | `NOTIFY_EXCLUDE_SESSIONS` | No | Colon-separated glob patterns matched against tmux session names. Matching sessions are skipped by the NTM monitor. Example: `autonomous-*:batch-*:tmp-*`. Useful for noisy automated sessions. |
 | `SUPPRESS_WHEN_ACTIVE` | No | Skip notifications when the tmux pane is actively focused. `"none"` (default) = always notify; `"pane"` = suppress if the pane and its window are both active. Useful when you're already looking at the agent. |
+| `NTFY_COOLDOWN_SECONDS` | No | Seconds before another notification can be sent for the same project. Defaults to `86400` (24h). The cooldown is cleared when you interact with the session. |
 
 ## Claude Code hooks setup
 
